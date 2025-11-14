@@ -1,0 +1,85 @@
+body{
+    background-color: #fff;
+      font-family: "Mulish", sans-serif;
+}
+
+*,::after,::before{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: #CC292B;
+    padding: 5% 2%;
+    /* border: 1px solid; */
+    border-radius: 30px;
+    margin-top: 5%;
+}
+
+
+.work-para p {
+    color: #fff;
+    font-size: 18px;
+}
+
+.work-para h1 {
+    font-size: 40px;
+    font-weight: 600;
+    color: #FFF;
+}
+
+.work-icons {
+    margin-top: 7%;
+    display: flex;
+    gap: 12px;
+}
+
+.work-icons a {
+    border: 1px solid;
+    border-radius: 50%;
+    padding: 2% 2.5%;
+    color: #fff;
+}
+form {
+    border: 1px solid #fff;
+    padding: 5%;
+    border-radius: 20px;
+    background-color: #D65455;
+}
+label.form-check-label {
+    color: #fff;
+}
+
+label.form-label {
+    color: #fff;
+}
+
+input#exampleInputEmail1 {
+    background-color: #D65455;
+    border: none;
+}
+
+
+input#exampleInputPassword1{
+   background-color: #D65455;
+    border: 1px solid #D65455;
+
+    border-bottom: 1px solid #fff;
+}
+
+input#exampleInputEmail1 {
+    background-color: #D65455;
+    border: 1px solid #D65455;
+
+    border-bottom: 1px solid #fff;
+}
+
+button.btn.btn-primary {
+    padding: 1em 5em;
+    border-radius: 30px;
+    background-color: #fff;
+    color: #000;
+    font-weight: 800;
+    border: none;
+}
